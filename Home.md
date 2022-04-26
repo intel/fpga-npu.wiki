@@ -20,7 +20,6 @@ The NPU framework consists of:
 The repository consists of the following directories:
 
 * [compiler](https://gitlab.com/andrew.boutros/npu-utoronto/-/tree/main/compiler): includes the NPU front-end (API and compiler) that users can use to write NPU workloads as Tensorflow Keras Sequential models
-* [quartus_proj](https://gitlab.com/andrew.boutros/npu-utoronto/-/tree/main/quartus_proj): includes a skeleton Quartus project for generating the NPU bitstream for the Stratix 10 NX FPGA
 * [rtl](/andrew.boutros/npu-utoronto/-/wikis/rtl/): includes the RTL implementation of the NPU hardware for the Stratix 10 NX FPGA
 * [scripts](https://gitlab.com/andrew.boutros/npu-utoronto/-/tree/main/scripts): includes testing scripts for C++ and RTL simulation of the NPU benchmark suite used in the [FPT'20](https://drive.google.com/file/d/1CDTD5kXgchni39XOS65-8yu0Xur9P3dF/view) paper
 * [simulator](https://gitlab.com/andrew.boutros/npu-utoronto/-/tree/main/simulator): includes the NPU C++ simulator used for fast NPU performance estimation and architecture exploration
